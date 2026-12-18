@@ -13,7 +13,7 @@ BACKUP_DIR="$SCRIPT_DIR/github_repo/backup_data"
 LOG_FILE="$SCRIPT_DIR/backup.log"
 
 REPO_DIR="$(git -C "$SCRIPT_DIR" rev-parse --show-toplevel)"
-BACKUP_RELATIVE_PATH="Problem_Statement_02/Automated_Backup/github_repo/backup_data"
+BACKUP_RELATIVE_PATH="Problem_Statement_02/Backup_To_Cloud/github_repo/backup_data"
 
 log_message() {
     echo "$(date '+%Y-%m-%d %H:%M:%S') - $1" | tee -a "$LOG_FILE"

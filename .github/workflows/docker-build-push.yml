@@ -1,5 +1,5 @@
 
-name: Build and Push Wisecow Docker Image
+name: Build, Push and Deploy Wisecow
 
 on:
   push:
@@ -38,3 +38,28 @@ jobs:
           tags: |
             suhasmattms7701/wisecow:latest
             suhasmattms7701/wisecow:${{ github.sha }}
+
+  deploy:
+    name: Deploy to Minikube
+    needs: docker
+    runs-on: self-hosted
+
+    if: github.ref == 'refs/heads/main'
+
+    steps:
+      - name: Verify Kubernetes Connection
+        run: kubectl get nodes
+
+      - name: Deploy New Image
+        run: |
+          kubectl set image deployment/wisecow-deployment \
+            wisecow=suhasmattms7701/wisecow:${{ github.sha }}
+
+      - name: Verify Deployment Rollout
+        run: |
+          kubectl rollout status deployment/wisecow-deployment --timeout=180s
+
+      - name: Verify Running Pods
+        run: |
+          kubectl get pods
+          kubectl get deployment wisecow-deployment

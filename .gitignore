@@ -1,0 +1,6 @@
+*.deb
+response
+*.log
+.env
+*.key
+*.pem

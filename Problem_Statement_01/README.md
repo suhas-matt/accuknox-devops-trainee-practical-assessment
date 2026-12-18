@@ -4,6 +4,16 @@
 
 This project containerises the Wisecow application and deploys it on Kubernetes. It includes automated Docker image building and publishing through GitHub Actions, automatic Kubernetes deployment, and HTTPS communication using TLS.
 
+## Source Application
+
+The Wisecow application used in this project was originally obtained from the following repository:
+
+**Original Repository:** [https://github.com/nyrahul/wisecow](https://github.com/nyrahul/wisecow)
+
+The source application was cloned, containerised using Docker, and deployed on Kubernetes with GitHub Actions CI/CD automation and HTTPS through NGINX Ingress.
+
+**Assessment Repository:** [https://github.com/suhas-matt/wisecow-kubernetes](https://github.com/suhas-matt/wisecow-kubernetes)
+
 ## 2. Technologies Used
 
 - Docker

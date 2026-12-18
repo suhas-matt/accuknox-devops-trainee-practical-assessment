@@ -12,7 +12,7 @@ The Wisecow application used in this project was originally obtained from the fo
 
 The source application was cloned, containerised using Docker, and deployed on Kubernetes with GitHub Actions CI/CD automation and HTTPS through NGINX Ingress.
 
-**Assessment Repository:** [https://github.com/suhas-matt/wisecow-kubernetes](https://github.com/suhas-matt/wisecow-kubernetes)
+**Assessment Repository:** [https://github.com/suhas-matt/accuknox-devops-trainee-practical-assessment)
 
 ## 2. Technologies Used
 

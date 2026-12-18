@@ -144,7 +144,7 @@ https://hub.docker.com/r/suhasmattms7701/wisecow
 
 ## 10. GitHub Repository
 
-https://github.com/suhas-matt/wisecow-kubernetes
+https://github.com/suhas-matt/accuknox-devops-trainee-practical-assessment
 
 ## 11. Conclusion
 
